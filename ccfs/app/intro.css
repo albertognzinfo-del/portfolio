@@ -1,0 +1,12 @@
+.ccfs-slot{aspect-ratio:16/9;display:grid;place-items:center;padding:1rem;text-align:center;color:var(--highlight);border:2px dashed var(--highlight)}
+.ccfs-sum{margin-top:3rem}
+.ccfs-list{margin-top:1.25rem;padding:0;list-style:none}
+.ccfs-list li{display:grid;grid-template-columns:2.75rem minmax(0,1fr);padding:1.5rem 0;border-top:1px solid var(--border)}
+.ccfs-num{font-size:1.75rem;line-height:1.1;font-weight:700}
+.ccfs-d{margin-top:.5rem;max-width:42rem}
+.ccfs-cta{padding-top:1.75rem;border-top:1px solid var(--border)}
+.ccfs-cta p{max-width:42rem}
+.ccfs-btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.ccfs-btn{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.75rem 1.5rem;border:1px solid var(--highlight);border-radius:.375rem;font-size:.875rem;font-weight:600;color:var(--highlight);transition:opacity .15s}
+.ccfs-btn:hover{opacity:.8}
+.ccfs-btn-main{background:var(--highlight);color:var(--background)}
