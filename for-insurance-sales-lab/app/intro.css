@@ -17,3 +17,5 @@
 @media (min-width:48rem){.isl-feature{grid-template-columns:minmax(0,1fr) 17.5rem;align-items:center;gap:3rem;padding:2.5rem 2.5rem 2.5rem 3rem}}
 @media (max-width:39.99rem){#ideas nav{flex-wrap:nowrap}#ideas nav a[href="#ideas"],#ideas nav a[href="#graphic-design"],#ideas nav a[href="#photography"],#ideas nav a[href="#about"]{display:none}}
 .isl-dl{margin-top:1.5rem}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+section[id],#short{scroll-margin-top:1.5rem}
