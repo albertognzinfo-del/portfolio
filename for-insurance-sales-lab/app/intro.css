@@ -10,5 +10,9 @@
 .ccfs-btn{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.75rem 1.5rem;border:1px solid var(--highlight);border-radius:.375rem;font-size:.875rem;font-weight:600;color:var(--highlight);transition:opacity .15s}
 .ccfs-btn:hover{opacity:.8}
 .ccfs-btn-main{background:var(--highlight);color:var(--background)}
-.isl-short{margin-top:1.25rem;width:100%;max-width:20rem}
 .isl-vslot{aspect-ratio:9/16}
+.isl-feature{margin-top:3.5rem;display:grid;gap:1.75rem;padding:1.5rem;border:1px solid var(--hairline);border-radius:.75rem;background:var(--surface)}
+.isl-feature-video{width:100%;max-width:17.5rem;justify-self:center}
+.isl-meta{margin-top:1rem;font-weight:600;letter-spacing:.01em}
+@media (min-width:48rem){.isl-feature{grid-template-columns:minmax(0,1fr) 17.5rem;align-items:center;gap:3rem;padding:2.5rem 2.5rem 2.5rem 3rem}}
+@media (max-width:39.99rem){#ideas nav{flex-wrap:nowrap}#ideas nav a[href="#ideas"],#ideas nav a[href="#graphic-design"],#ideas nav a[href="#photography"],#ideas nav a[href="#about"]{display:none}}
